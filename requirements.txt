@@ -1,0 +1,12 @@
+pandas
+numpy
+scipy
+tifffile
+opencv-python
+matplotlib
+umap-learn
+scikit-learn
+tqdm
+
+# matplotlib env variable not supported in pyinstaller, use matplotlib==3.0.2 when packaging.
+# python 3.8
